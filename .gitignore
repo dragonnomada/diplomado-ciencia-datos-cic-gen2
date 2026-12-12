@@ -3,6 +3,8 @@
 ~$*
 
 conjuntos/catdogs/
+conjuntos/conjuntos/Health_and_Personal_Care.jsonl
+*.jsonl
 
 transformers/
 
