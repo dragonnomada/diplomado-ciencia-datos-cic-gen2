@@ -1,0 +1,43 @@
+Diplomado -> Grado de Diploma
+
+Foto, Validez, Especialidad
+
+6 meses / 1 año para obtenerlo
+
+Presentar ante un jurado su trabajo final
+
+Se realiza junto algún profesor del diplomado
+
+Mínimo de 10 / 20 cuartillas
+
+Protocolo recomendado:
+
+1. Intruducción para presentar el problema
+2. Marco teórico (lo que se necesita comprender para entender los resultados)
+3. Desarrollo: Algoritmo / Algunos códigos interesantes (el paso a paso)
+4. Resultados: Tablas de comparación de métricas, gráficas (lo alcanzado)
+5. Conclusiones: Un resumen general y trabajo futuro (hacía donde va)
+6. Referencias: Forma APA (bibliografía)
+
+Puede ser word, latex o pages -> PDF
+
+* Además preparar un PDF en formato de presentación
+
+Formato es libre, pero requiere los logos del IPN, CIC
+
+---
+
+Título (provisional)
+
+Resumen de su trabajo (lo que idean)
+
+Ejemplo:
+
+> Red neuronal multicapa para aprender la Supervivencia del Titanic
+> Comparación de la supervivencia por género en los pasajeros del titanic usando redes neuronales
+
+Utilizar una red neuronal con diferentes arquitecturas (cantidad de neuronas y capas)
+para predecir la supervivencia del titanic y comparar la supervivencia del pasajero
+si se cambia su género de hombre a mujer o de mujer a hombre. 
+
+Esto respondería la pregunta: ¿Cómo cambiaría la supervivencia de los pasajeros si se les cambiara el género? Por ejemplo, una mujer podría tener una supervivencia de 0.8 según la red neuronal, pero un hombre con las mismas características podría bajar a 0.3 según la predicción de la red neuronal.
